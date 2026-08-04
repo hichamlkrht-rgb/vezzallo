@@ -1,0 +1,303 @@
+{
+    "user_facebook_vezzallo@app.com": {
+        "username": "مستخدم Facebook",
+        "password": "social_login_secure",
+        "favorites": [],
+        "downloads": [],
+        "history": [],
+        "notes": ""
+    },
+    "user_google_vezzallo@app.com": {
+        "username": "مستخدم Google",
+        "password": "social_login_secure",
+        "favorites": [],
+        "downloads": [],
+        "history": [],
+        "notes": ""
+    },
+    "user_apple_vezzallo@app.com": {
+        "username": "مستخدم Apple",
+        "password": "social_login_secure",
+        "favorites": [],
+        "downloads": [],
+        "history": [],
+        "notes": ""
+    },
+    "demo_apple_user@vezzallo.com": {
+        "username": "مستخدم Apple",
+        "password": "apple_oauth_user",
+        "favorites": [],
+        "downloads": [],
+        "history": [],
+        "notes": ""
+    },
+    "demo_facebook_user@vezzallo.com": {
+        "username": "مستخدم Facebook",
+        "password": "facebook_oauth_user",
+        "favorites": [],
+        "downloads": [],
+        "history": [],
+        "notes": ""
+    },
+    "hichamlkherd@icloud.com": {
+        "username": "kjjhjzij",
+        "password": "jkjshhjd",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 37854,
+                "media_type": "tv",
+                "title": "ون بيس",
+                "poster": "https://image.tmdb.org/t/p/w500/zftx59xeJOJtsmRdwqo4rn6zNpj.jpg"
+            },
+            {
+                "id": 46298,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/uTP81XMRbAIRY3wH3w1r8NpR2wq.jpg",
+                "title": "القناص"
+            }
+        ],
+        "notes": ""
+    },
+    "hshamalkhrt111@gmail.com": {
+        "username": "hiyuz",
+        "password": "kjhgd",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 1108427,
+                "media_type": "movie",
+                "title": "موانا",
+                "poster": "https://image.tmdb.org/t/p/w500/wL0fAAvNd2Uk7Sok620oVaaItIS.jpg"
+            },
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg",
+                "title": "سبايدر-مان: يوم جديد"
+            },
+            {
+                "id": 95479,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/feS8k6Wy8b0mLGzJLwmEyVkZ9xx.jpg",
+                "title": "JUJUTSU KAISEN"
+            },
+            {
+                "id": 37854,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/zftx59xeJOJtsmRdwqo4rn6zNpj.jpg",
+                "title": "ون بيس"
+            }
+        ],
+        "notes": ""
+    },
+    "hichdsugH@GUYGG": {
+        "username": "HGFGF",
+        "password": "DHHGTGZFG",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 37854,
+                "media_type": "tv",
+                "title": "ون بيس",
+                "poster": "https://image.tmdb.org/t/p/w500/zftx59xeJOJtsmRdwqo4rn6zNpj.jpg"
+            },
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg",
+                "title": "سبايدر-مان: يوم جديد"
+            }
+        ],
+        "notes": ""
+    },
+    "HHGUUTG@HGFF": {
+        "username": "JNHHJDXG",
+        "password": "UJYHYHGGF",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 37854,
+                "media_type": "tv",
+                "title": "ون بيس",
+                "poster": "https://image.tmdb.org/t/p/w500/zftx59xeJOJtsmRdwqo4rn6zNpj.jpg"
+            },
+            {
+                "id": 233643,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/ipqu76qqHiVB2vlK2gGZNwF9SwX.jpg",
+                "title": "しーくれっとみっしょん～潜入捜査官は絶対に負けない！～"
+            },
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg",
+                "title": "سبايدر-مان: يوم جديد"
+            }
+        ],
+        "notes": ""
+    },
+    "HGYZGEG@JHF": {
+        "username": "UJHHGGD",
+        "password": "UJHGFE",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 273240,
+                "media_type": "tv",
+                "title": "خارج الحرم الجامعي",
+                "poster": "https://image.tmdb.org/t/p/w500/mIHlUjx6nQgbScAG4u3O1nIH8KJ.jpg"
+            },
+            {
+                "id": 30984,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/tEUE489V8OGlPAbY0VkNbkXbXMv.jpg",
+                "title": "المطهر"
+            },
+            {
+                "id": 46298,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/uTP81XMRbAIRY3wH3w1r8NpR2wq.jpg",
+                "title": "القناص"
+            },
+            {
+                "id": 70998,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/ueI9EeoRdMVa7hWEm21nQEU8Zv3.jpg",
+                "title": "僧侶と交わる色欲の夜に…"
+            },
+            {
+                "id": 233643,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/ipqu76qqHiVB2vlK2gGZNwF9SwX.jpg",
+                "title": "しーくれっとみっしょん～潜入捜査官は絶対に負けない！～"
+            },
+            {
+                "id": 37854,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/zftx59xeJOJtsmRdwqo4rn6zNpj.jpg",
+                "title": "ون بيس"
+            },
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg",
+                "title": "سبايدر-مان: يوم جديد"
+            }
+        ],
+        "notes": ""
+    },
+    "KJHUJHGYH@KH": {
+        "username": "KJHHGD",
+        "password": "HGFGGD",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "title": "سبايدر-مان: يوم جديد",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg"
+            }
+        ],
+        "notes": ""
+    },
+    "HGTGD@GF": {
+        "username": "JHUGGC",
+        "password": "HDUYGD",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "title": "سبايدر-مان: يوم جديد",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg"
+            }
+        ],
+        "notes": ""
+    },
+    "JHGDUYHG@HG": {
+        "username": "JIOUHD",
+        "password": "HGDSSS",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 46298,
+                "media_type": "tv",
+                "title": "القناص",
+                "poster": "https://image.tmdb.org/t/p/w500/uTP81XMRbAIRY3wH3w1r8NpR2wq.jpg"
+            },
+            {
+                "id": 70998,
+                "media_type": "tv",
+                "poster": "https://image.tmdb.org/t/p/w500/ueI9EeoRdMVa7hWEm21nQEU8Zv3.jpg",
+                "title": "僧侶と交わる色欲の夜に…"
+            },
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg",
+                "title": "سبايدر-مان: يوم جديد"
+            }
+        ],
+        "notes": ""
+    },
+    "hdjdhh@hdh": {
+        "username": "Hdhdhdv",
+        "password": "vxhdhdhh",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 969681,
+                "media_type": "movie",
+                "title": "سبايدر-مان: يوم جديد",
+                "poster": "https://image.tmdb.org/t/p/w500/jKXCXzWpx1vNdcqGILex0hq27fK.jpg"
+            }
+        ],
+        "notes": ""
+    },
+    "hdbdhdh@hdv": {
+        "username": "Hdjdhdh",
+        "password": "hdhdh",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 1081003,
+                "media_type": "movie",
+                "title": "سوبرجيرل",
+                "poster": "https://image.tmdb.org/t/p/w500/qdSh923DHzTh9vWz4pGTbYpkXIy.jpg"
+            }
+        ],
+        "notes": ""
+    },
+    "hdhdhsh@jdhdh": {
+        "username": "Hdhdhh",
+        "password": "gdbdhd",
+        "favorites": [],
+        "downloads": [],
+        "history": [
+            {
+                "id": 1007757,
+                "media_type": "movie",
+                "title": "في كل جسد حكاية",
+                "poster": "https://image.tmdb.org/t/p/w500/c2m0KshJuJMxVhPaB352U8Tuk5E.jpg"
+            },
+            {
+                "id": 980431,
+                "media_type": "movie",
+                "poster": "https://image.tmdb.org/t/p/w500/hN5iHcubOt8MkJN6vVDNg4iCwlW.jpg",
+                "title": "أفاتار: آخر مسخّر هواء – الأصداء والتداعيات"
+            }
+        ],
+        "notes": ""
+    }
+}
