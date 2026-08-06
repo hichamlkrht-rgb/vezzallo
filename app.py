@@ -4,6 +4,7 @@ import os
 import sys
 import json
 import urllib.parse
+from datetime import timedelta  # أضفنا هذه المكتبة لتحديد مدة الجلسة
 
 # تحديد مجلد القوالب
 if getattr(sys, 'frozen', False):
@@ -13,6 +14,9 @@ else:
 
 app = Flask(__name__)
 app.secret_key = "vezzallo_secret_key"
+
+# جعل جلسة الدخول دائمة (تستمر لمدة 30 يوماً مثلاً حتى لو أغلقت التطبيق)
+app.permanent_session_lifetime = timedelta(days=30)
 
 TMDB_API_KEY = "ede95fd096f5b7dba45ae435e7462554"
 
@@ -205,7 +209,7 @@ HTML_SPLASH = """
         @keyframes fadeIn { 0% { opacity: 0; transform: scale(0.9); } 100% { opacity: 1; transform: scale(1); } }
     </style>
     <script>
-        setTimeout(function() { window.location.href = "/login"; }, 3000);
+        setTimeout(function() { window.location.href = "/home"; }, 3000);
     </script>
 </head>
 <body>
@@ -814,6 +818,8 @@ HTML_NOTES = """
 
 @app.route("/")
 def splash():
+    if session.get("user_email"):
+        return redirect(url_for("index"))
     return render_template_string(HTML_SPLASH)
 
 @app.route("/login", methods=["GET", "POST"])
@@ -825,6 +831,7 @@ def login():
         password = request.form.get("password")
         USERS_DB = load_users_db()
         if email in USERS_DB and USERS_DB[email]["password"] == password:
+            session.permanent = True
             session["user_email"] = email
             session["username"] = USERS_DB[email]["username"]
             session["favorites"] = USERS_DB[email]["favorites"]
@@ -857,6 +864,7 @@ def register():
                 "notes": ""
             }
             save_users_db(USERS_DB)
+            session.permanent = True
             session["user_email"] = email
             session["username"] = username
             session["favorites"] = []
@@ -911,6 +919,7 @@ def social_callback(platform):
                     }
                     save_users_db(USERS_DB)
                 
+                session.permanent = True
                 session["user_email"] = email
                 session["username"] = USERS_DB[email]["username"]
                 session["favorites"] = USERS_DB[email]["favorites"]
